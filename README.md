@@ -88,12 +88,11 @@ Open to collaboration. Reach out on [LinkedIn](https://www.linkedin.com/in/itana
 | 💼 Role | 🏢 Organization | ⏰ Timeline |
 |:--|:--|:--|
 | **DevOps Engineer** 🟢 | [**8848 Digital LLP**](https://8848digital.com/) | Aug 2023 – Present |
-| **Sr. DevOps Engineer** | [**CloudPlinth Technologies**](https://cloudplinth.com/) | May 2023 – Aug 2023 |
-| **Software Developer, Infra / DevOps** | [**HeaTRec Solutions**](https://heatrecsolutions.com/) | May 2022 – May 2023 |
-| **Analytics Associate** | [**Accenture**](https://www.accenture.com/) | Oct 2021 – Apr 2022 |
+| **Platform Engineer (Freelance)** | [**CloudPlinth Technologies**](https://cloudplinth.com/) | May 2023 – Aug 2023 |
+| **Software Engineer, Infra / DevOps** | [**HeaTRec Solutions**](https://heatrecsolutions.com/) | May 2022 – Aug 2023 |
+| **Analytics Associate** | [**Accenture**](https://www.accenture.com/) | Nov 2021 – Apr 2022 |
 | **Freelancer (Top Rated)** | [**Upwork**](https://www.upwork.com/freelancers/itanand/) | Mar 2020 – nov 2021 |
-| **Development Intern** | [**CCTech**](https://cctech.co.in/) | Apr 2021 – Jul 2021 |
-| **Founder & CEO** | [**Webshilla**](https://www.webshilla.com) | Mar 2019 – Oct 2021 |
+| **Software Engineer** | [**USIB The Team**](https://www.usib-the-team.com) | Mar 2019 – Oct 2021 |
 | **Founder & Instructor** | [**Unusual Engineer**](https://www.youtube.com/channel/unusualengineer) | YouTube |
 
 </div>
