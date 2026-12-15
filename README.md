@@ -9,7 +9,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F74C4C,100:BB2ACF&height=230&section=header&text=Hola%2C%20I%20am%20Anand%20%F0%9F%91%8B&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=DevOps%20Engineer%20%7C%20DevSecOps%20%7C%203x%20AWS%20%7C%20Tech%20Blogger&descSize=18&descAlignY=58&animation=fadeIn" alt="Hola, I am Anand" width="100%"/>
 
 <a href="https://github.com/itanand">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3200&pause=1000&color=F74C4C&center=true&vCenter=true&width=640&height=45&lines=Hi+%F0%9F%91%8B%2C+I+am+Anand+Mohan.;Sr.+DevOps+Engineer+%40+8848+Digital;A+Developer+%26+a+Platform+Engineer+Learner;Building+robust+platforms+on+the+cloud+%E2%98%81%EF%B8%8F" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3200&pause=1000&color=F74C4C&center=true&vCenter=true&width=640&height=45&lines=Hi+%F0%9F%91%8B%2C+I+am+Anand+Mohan.;Sr.+DevOps+Engineer+%40+8848+Digital;A+Developer+%26+a+Platform+Engineer;Building+robust+platforms+on+the+cloud+%E2%98%81%EF%B8%8F" alt="Typing animation" />
 </a>
 
 <br/>
